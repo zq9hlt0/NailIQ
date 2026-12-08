@@ -346,4 +346,4 @@ reasonably decide yourself")
 
 ## AI development disclosure
 
-Claude Code and OpenAI Codex wrote much of the code under Anish Pentyala's direction. Anish directed and reviewed model selection, training runs, evaluation decisions, and final changes. See ATTRIBUTION.md for model and dataset sources. The project is not clinically validated.
+Claude Code and OpenAI Codex wrote much of the code under zq9hlt0's direction. zq9hlt0 directed and reviewed model selection, training runs, evaluation decisions, and final changes. See ATTRIBUTION.md for model and dataset sources. The project is not clinically validated.
