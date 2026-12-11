@@ -32,4 +32,4 @@ an app demonstration. We will not assume public/commercial use or raw-data
 redistribution permission from dataset access.
 
 Thank you,
-Anish
+[Name]
