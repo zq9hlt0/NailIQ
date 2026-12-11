@@ -35,4 +35,4 @@ This request concerns data and reviews already collected; it does not ask your t
 to label new photographs or provide a clinical service.
 
 Thank you,
-Anish
+[Name]
