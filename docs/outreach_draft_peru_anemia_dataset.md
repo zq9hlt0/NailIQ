@@ -17,7 +17,7 @@ Would you be willing to share it for non-commercial research evaluation? We woul
 only under whatever terms you set, not redistribute it, and share our results with you.
 
 Thank you for considering this.
-Anish
+[Name]
 
 ---
 
@@ -41,4 +41,4 @@ non-commercial research evaluation? We would credit your paper, use the data onl
 and share our results with you.
 
 Thank you for considering this.
-Anish
+[Name]
