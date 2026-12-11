@@ -84,10 +84,10 @@ public Arthitaya license. Runtime crops are additional views, not new independen
 
 Evidence artifacts:
 
-- [Frozen VALID](<C:/Users/Anish/OneDrive - Lake Washington School District/Desktop/Projects/CAC 2026 Nail Health App/ml/eval/goal60_final_frozen_valid.json>)
-- [Final TEST](<C:/Users/Anish/OneDrive - Lake Washington School District/Desktop/Projects/CAC 2026 Nail Health App/ml/eval/goal60_final_frozen_test.json>)
-- [Selection and per-source metrics](<C:/Users/Anish/OneDrive - Lake Washington School District/Desktop/Projects/CAC 2026 Nail Health App/ml/eval/goal60_final_selection.json>)
-- [Phone regression](<C:/Users/Anish/OneDrive - Lake Washington School District/Desktop/Projects/CAC 2026 Nail Health App/ml/eval/goal60_final_frozen_phone.json>)
+- [Frozen VALID](<C:/Users/<user>/OneDrive/Desktop/Projects/CAC 2026 Nail Health App/ml/eval/goal60_final_frozen_valid.json>)
+- [Final TEST](<C:/Users/<user>/OneDrive/Desktop/Projects/CAC 2026 Nail Health App/ml/eval/goal60_final_frozen_test.json>)
+- [Selection and per-source metrics](<C:/Users/<user>/OneDrive/Desktop/Projects/CAC 2026 Nail Health App/ml/eval/goal60_final_selection.json>)
+- [Phone regression](<C:/Users/<user>/OneDrive/Desktop/Projects/CAC 2026 Nail Health App/ml/eval/goal60_final_frozen_phone.json>)
 
 Across all 14 findings, the final TEST healthy-label scan has:
 
@@ -97,4 +97,4 @@ Across all 14 findings, the final TEST healthy-label scan has:
 - Any pre-policy inconclusive finding: 60.3% (144/239).
 These scan-level rates differ from each condition's false-positive rate; abstention is not a correct healthy call.
 
-![All-14 TEST recall and uncertainty](<C:/Users/Anish/OneDrive - Lake Washington School District/Desktop/Projects/CAC 2026 Nail Health App/docs/goal60-test-recall.png>)
+![All-14 TEST recall and uncertainty](<C:/Users/<user>/OneDrive/Desktop/Projects/CAC 2026 Nail Health App/docs/goal60-test-recall.png>)
