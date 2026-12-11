@@ -76,4 +76,4 @@ remain unconfirmed. Do not infer permission from public PMC text or treat it as
 newly acquired data. A prepared request is in goal60-terry-data-request.md; unsent.
 
 This offers a way to obtain already-completed review remotely if the authors can
-share permitted de-identified data; it does not require Anish to recruit a reviewer.
+share permitted de-identified data; it does not require the author to recruit a reviewer.
