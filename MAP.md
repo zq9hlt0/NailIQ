@@ -1,6 +1,6 @@
 # Project map
 
-Canonical history: C:\Users\Anish\OneDrive - Lake Washington School District\Desktop\Obsidian Vaults\NailIQ
+Canonical history: C:\Users\<user>\OneDrive\Desktop\Obsidian Vaults\NailIQ
 
 Read the vault Home.md and relevant notes before historical investigation. Update the vault after meaningful project work.
 
